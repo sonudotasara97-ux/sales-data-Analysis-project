@@ -24,3 +24,5 @@ This is a beginner-level Data Analysis project using Python. It analyzes sample 
 
 ## Project Type
 Beginner Python Data Analysis Project using sample data.
+## Conclusion
+This project helped me understand how Python can be used to analyze sales data, identify top-performing products, and visualize business insights using charts.
